@@ -1,0 +1,99 @@
+nav {
+	display: flex;
+}
+
+.first {
+    width: 32px;
+    height: 13px;
+    color: rgba(0, 0, 0, 1);
+    font-family: Roboto;
+    margin-left: 137px;	
+    margin-right: 35px;
+    font-weight: 700;
+}
+
+.second {
+	width: 59px;
+    height: 13px;
+    color: rgba(0, 0, 0, 1);
+    font-family: Roboto;
+    margin-left:35px;
+    margin-right: 35px;
+    font-weight: 700;	
+}
+
+.third {
+	width: 44px;
+    height: 13px;
+    color: rgba(0, 0, 0, 1);
+    font-family: Roboto;
+    margin-left:35px;
+    margin-right: 35px;	
+    font-weight: 700;
+}
+
+.fourth {
+	width: 50px;
+    height: 13px;
+    color: rgba(0, 0, 0, 1);
+    font-family: Roboto;
+    margin-left:35px;
+    font-weight: 700;
+}
+
+h1 {
+	width: 120px;
+	height: 28px;
+	font-family: Roboto;
+	font-weight: 700;
+	color: rgba(0, 0, 0, 1);
+	margin-left: 137px;
+	margin-top: 42px;
+}
+
+.pic1 {
+	width: 362px;
+	height: 186px;
+	margin-left: 137px;
+	margin-top: 27px;
+	z-index: -1;
+}
+
+.pic2 {
+	width: 362px;
+	height: 186px;
+	margin-left: 40px;
+	margin-top: 40px;
+}
+
+.pic3 {
+	width: 362px;
+	height: 186px;
+	margin-left: 40px;
+	margin-top: 40px;
+	margin-right: 13px
+}
+
+body {
+	background-color: rgba(241, 241, 241, 1);
+}
+
+.pic4 {
+	width: 32px;
+	height: 32px;
+	margin-left: 29px;
+	border-radius: 50%;
+}
+
+.card {
+	width: 362px;
+	height: 171px;
+    background-color: rgba(255, 255, 255, 1);
+    border-radius: 5px;
+    vertical-align: bottom;
+    display: inline-block;
+}
+
+.cont-1 {
+	margin: 50px 0;
+}
